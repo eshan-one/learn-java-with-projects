@@ -20,7 +20,7 @@ Each `NOTES.md` stays short: the Java idea, the TS/Go equivalent, and the one th
 
 | Chapter | Topic | Code | Notes |
 |:--|:--|:--:|:--:|
-| 1 | | ☐ | ☐ |
+| 1 | [Getting started](ch01-getting-started/) · Mesozoic Eden sign | ✅ | ✅ |
 | 2 | | ☐ | ☐ |
 | 3 | | ☐ | ☐ |
 | 4 | | ☐ | ☐ |
